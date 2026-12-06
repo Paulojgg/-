@@ -16,3 +16,5 @@
 /Tests/*.xml
 /Captures/
 /Assets/Scenes/SampleScene.unity*
+/Documentation/
+/.vsconfig
